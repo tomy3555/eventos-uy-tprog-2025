@@ -1,6 +1,8 @@
 # eventos-uy-tprog-2025
 Proyecto eventos.uy – Taller de Programación 2025
 
+> **University group project.** Built by a team of five students at Universidad de la República (Uruguay), 2025. I worked mostly on the web and mobile clients, and on parts of the business logic, tests and web services. This repository is a copy of the final version, so the commit history does not show the work of the whole team. The rest of this document is in Spanish.
+
 - **Tarea 1**: lógica de negocio + aplicación de escritorio en Swing.
 - **Tarea 2**: sitio web para escritorio (JSP/Servlets) integrado al Servidor Central.
 - **Tarea 3**: dispositivo móvil (RWD), Web Services, persistencia con JPA/HSQLDB y empaquetado con Maven.
